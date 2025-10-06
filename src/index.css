@@ -1,0 +1,132 @@
+@import "tailwindcss"; 
+
+/* Default light theme */
+body {
+  background-color: white;
+  color: black;
+  font-family:"Poppins";
+}
+
+/* Dark mode */
+body.dark {
+  background-color: #111;
+  color: #eee;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #fdfcf8;
+  color: black;
+}
+body.dark .navbar {
+  background-color: #222;
+  color: white;
+}
+
+/* Hero section */
+.hero {
+  background-color: #fff;
+}
+body.dark .hero {
+  background-color: #333;
+  color: #fff;
+}
+
+/* Footer */
+.footer {
+  background-color: #F9FAFB;
+}
+body.dark .footer {
+  background-color: #333;
+  color: #ddd;
+}
+
+/* searchIngredients */
+.searchIngredients{
+  background-color: color-mix(in_oklab,_#f5f5dc 50%,_transparent);
+}
+body.dark .searchIngredients{
+  background-color: #333;
+  color: #fff;
+}
+
+.searchIngredients-box{
+  background-color: color-mix(in_oklab,_#f5f5dc 50%,_transparent);
+}
+body.dark .searchIngredients-box{
+  background-color: #222;
+  color: #fff;
+}
+.searchIngredients-searchbox{
+  background-color: #faebd7;
+}
+body.dark .searchIngredients-searchbox{
+  color: black;
+  box-shadow: 0 4px 30px rgba(141, 249, 150, 0.25);
+}
+/* .btn{
+  background-color: #faebd7;
+} */
+body.dark .btn-org{
+  box-shadow: 0px 2px 20px orangered;
+}
+
+/* Recipe Cards */
+body.dark .recipe-box{
+  background-color: #111;
+  color: white;
+}
+body.dark .recipe-cards{
+  background-color: #333;
+  color: white;
+}
+body.dark .recipe-cards-outer{
+  background-color: #333;
+  color: white;
+}
+body.dark .recipe-cards-outer:hover{
+  box-shadow: 0px 6px 30px rgb(129, 211, 129, 0.50);
+}
+
+body.dark .btn-grn{
+  box-shadow: 0px 2px 20px rgb(107, 203, 107, 0.50);
+}
+
+body.dark .smart{
+  background-color: #333;
+  color: #fff;
+}
+
+body.dark .smartbox-1-shadow{
+  box-shadow: 0px 4px 20px rgba(234, 137, 101, 0.50);
+}
+body.dark .smart-heading{
+  color: #fff;
+  text-shadow: 0px 2px 4px rgba(187, 105, 75, 0.5);
+}
+body.dark .smartbox-1-shadow:hover{
+  box-shadow: 0px 4px 20px #f08362;
+}
+body.dark .smart-text{
+  color: #fff;
+}
+body.dark .smartbox-2-shadow{
+  box-shadow: 0px 4px 20px rgba(92, 231, 92, 0.5);
+}
+body.dark .smart2-heading{
+  color: #fff;
+  text-shadow: 0px 2px 4px rgba(92, 231, 92, 0.50);
+}
+body.dark .smartbox-2-shadow:hover{
+  box-shadow: 0px 4px 20px #8fbc8f;
+}
+body.dark .smartbox-3-shadow{
+  box-shadow: 0px 4px 20px rgb(210, 196, 67, 0.5);
+}
+body.dark .smart3-heading{
+  color: #fff;
+  text-shadow: 0px 2px 4px rgb(172, 92, 63);
+}
+body.dark .smartbox-3-shadow:hover{
+  box-shadow: 0px 4px 20px #deb887;
+}

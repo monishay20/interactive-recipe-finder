@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "title": "Creamy Tomato Basil Pasta",
+    "image": "https://spoonacular.com/recipeImages/716429-556x370.jpg",
+    "readyInMinutes": 25,
+    "servings": 2,
+    "summary": "A smooth & creamy tomato sauce infused with basil and garlic, tossed with your favorite pasta. Perfect for a cozy dinner.",
+    "diets": ["vegetarian", "gluten free"],
+    "spoonacularScore": 85
+  },
+  {
+    "id": 2,
+    "title": "Chicken Fried Rice with Veggies",
+    "image": "https://spoonacular.com/recipeImages/715538-556x370.jpg",
+    "readyInMinutes": 30,
+    "servings": 3,
+    "summary": "A quick and tasty chicken fried rice loaded with colorful vegetables, eggs, and light soy seasoning.",
+    "diets": ["high protein"],
+    "spoonacularScore": 80
+  },
+  {
+    "id": 3,
+    "title": "Avocado Egg Toast",
+    "image": "https://spoonacular.com/recipeImages/794349-556x370.jpg",
+    "readyInMinutes": 10,
+    "servings": 1,
+    "summary": "Simple and nutritious — mashed avocado seasoned with salt & pepper, topped with a sunny-side-up egg on toasted bread.",
+    "diets": ["vegetarian"],
+    "spoonacularScore": 75
+  },
+  {
+    "id": 4,
+    "title": "Grilled Salmon with Lemon Butter",
+    "image": "https://spoonacular.com/recipeImages/715433-556x370.jpg",
+    "readyInMinutes": 20,
+    "servings": 2,
+    "summary": "Fresh salmon fillets grilled and finished with a tangy lemon butter sauce — light, flavorful, and easy to make.",
+    "diets": ["pescatarian", "gluten free"],
+    "spoonacularScore": 90
+  },
+  {
+    "id": 5,
+    "title": "Vegetable Stir Fry Noodles",
+    "image": "https://spoonacular.com/recipeImages/660751-556x370.jpg",
+    "readyInMinutes": 18,
+    "servings": 2,
+    "summary": "Colorful mix of bell peppers, broccoli, carrots, and noodles stir-fried in soy garlic sauce — tasty and fast.",
+    "diets": ["vegan"],
+    "spoonacularScore": 78
+  },
+  {
+    "id": 6,
+    "title": "Beef Taco Salad",
+    "image": "https://spoonacular.com/recipeImages/630508-556x370.jpg",
+    "readyInMinutes": 15,
+    "servings": 2,
+    "summary": "Crunchy salad with seasoned ground beef, lettuce, corn, tomatoes, cheese, and a zesty dressing.",
+    "diets": ["high protein"],
+    "spoonacularScore": 82
+  },
+  {
+    "id": 7,
+    "title": "Banana Pancakes",
+    "image": "https://spoonacular.com/recipeImages/715497-556x370.jpg",
+    "readyInMinutes": 12,
+    "servings": 2,
+    "summary": "Fluffy pancakes made with ripe bananas and oats — great for a sweet breakfast that’s also wholesome.",
+    "diets": ["vegetarian"],
+    "spoonacularScore": 70
+  },
+  {
+    "id": 8,
+    "title": "Creamy Mushroom Soup",
+    "image": "https://spoonacular.com/recipeImages/716429-556x370.jpg",
+    "readyInMinutes": 35,
+    "servings": 4,
+    "summary": "A velvety mushroom soup with onions, garlic, cream, and herbs — serve with crusty bread for comfort food.",
+    "diets": ["vegetarian", "gluten free"],
+    "spoonacularScore": 88
+  },
+  {
+    "id": 9,
+    "title": "Shrimp & Broccoli Stir Fry",
+    "image": "https://spoonacular.com/recipeImages/715495-556x370.jpg",
+    "readyInMinutes": 22,
+    "servings": 2,
+    "summary": "Juicy shrimp stir-fried with broccoli in a garlicky soy sauce — light yet full of flavor.",
+    "diets": ["pescatarian", "gluten free"],
+    "spoonacularScore": 86
+  },
+  {
+    "id": 10,
+    "title": "Chocolate Chip Cookies",
+    "image": "https://spoonacular.com/recipeImages/636432-556x370.jpg",
+    "readyInMinutes": 25,
+    "servings": 12,
+    "summary": "Classic soft-baked chocolate chip cookies — buttery, sweet, and perfect with milk or coffee.",
+    "diets": ["vegetarian"],
+    "spoonacularScore": 95
+  },
+  {
+    "id": 11,
+    "title": "Greek Salad with Feta",
+    "image": "https://spoonacular.com/recipeImages/780624-556x370.jpg",
+    "readyInMinutes": 10,
+    "servings": 2,
+    "summary": "Fresh cucumbers, tomatoes, olives, and feta cheese tossed in olive oil and herbs — refreshing side or light meal.",
+    "diets": ["vegetarian", "gluten free"],
+    "spoonacularScore": 83
+  },
+  {
+    "id": 12,
+    "title": "Turkey Sandwich with Avocado",
+    "image": "https://spoonacular.com/recipeImages/654959-556x370.jpg",
+    "readyInMinutes": 15,
+    "servings": 1,
+    "summary": "Whole grain bread layered with turkey slices, mashed avocado, lettuce, and tomato — a quick wholesome sandwich.",
+    "diets": ["high protein"],
+    "spoonacularScore": 77
+  },
+  {
+    "id": 13,
+    "title": "Vegetable Omelette",
+    "image": "https://spoonacular.com/recipeImages/581586-556x370.jpg",
+    "readyInMinutes": 10,
+    "servings": 1,
+    "summary": "Eggs whisked and cooked with mixed vegetables like bell peppers, spinach, onions — a quick protein breakfast.",
+    "diets": ["vegetarian", "gluten free"],
+    "spoonacularScore": 79
+  },
+  {
+    "id": 14,
+    "title": "Pesto Zucchini Noodles",
+    "image": "https://spoonacular.com/recipeImages/716427-556x370.jpg",
+    "readyInMinutes": 20,
+    "servings": 2,
+    "summary": "Zucchini sliced into noodles and coated in fresh basil pesto — low carb and full of flavor.",
+    "diets": ["vegetarian", "low carb", "gluten free"],
+    "spoonacularScore": 84
+  },
+  {
+    "id": 15,
+    "title": "Mango Smoothie Bowl",
+    "image": "https://spoonacular.com/recipeImages/794349-556x370.jpg",
+    "readyInMinutes": 5,
+    "servings": 1,
+    "summary": "Blended mango with banana and coconut milk, topped with granola and fresh fruit — perfect for breakfast.",
+    "diets": ["vegan", "gluten free"],
+    "spoonacularScore": 90
+  },
+  {
+    "id": 16,
+    "title": "Beetroot & Feta Salad",
+    "image": "https://spoonacular.com/recipeImages/716429-556x370.jpg",
+    "readyInMinutes": 15,
+    "servings": 2,
+    "summary": "Roasted beetroot tossed with greens, feta, and a tangy vinaigrette — earthy and refreshing.",
+    "diets": ["vegetarian", "gluten free"],
+    "spoonacularScore": 82
+  },
+  {
+    "id": 17,
+    "title": "Teriyaki Chicken Skewers",
+    "image": "https://spoonacular.com/recipeImages/715447-556x370.jpg",
+    "readyInMinutes": 25,
+    "servings": 3,
+    "summary": "Grilled chicken chunks glazed in sweet teriyaki sauce, served on skewers with veggies — fun and tasty.",
+    "diets": ["high protein"],
+    "spoonacularScore": 88
+  },
+  {
+    "id": 18,
+    "title": "Quinoa & Black Bean Salad",
+    "image": "https://spoonacular.com/recipeImages/784786-556x370.jpg",
+    "readyInMinutes": 20,
+    "servings": 2,
+    "summary": "Nutty quinoa mixed with black beans, corn, tomatoes, and lime — healthy and filling.",
+    "diets": ["vegan", "gluten free"],
+    "spoonacularScore": 85
+  },
+  {
+    "id": 19,
+    "title": "Shrimp Tacos with Slaw",
+    "image": "https://spoonacular.com/recipeImages/715497-556x370.jpg",
+    "readyInMinutes": 20,
+    "servings": 2,
+    "summary": "Soft tortillas filled with spiced shrimp, cabbage slaw, and lime crema — vibrant and flavorful.",
+    "diets": ["pescatarian"],
+    "spoonacularScore": 87
+  },
+  {
+    "id": 20,
+    "title": "Spinach & Ricotta Stuffed Pasta",
+    "image": "https://spoonacular.com/recipeImages/716427-556x370.jpg",
+    "readyInMinutes": 30,
+    "servings": 3,
+    "summary": "Pasta shells stuffed with ricotta and spinach, baked in marinara sauce and topped with cheese — comforting and hearty.",
+    "diets": ["vegetarian"],
+    "spoonacularScore": 89
+  },
+  {
+    "id": 21,
+    "title": "Coconut Curry Chickpeas",
+    "image": "https://spoonacular.com/recipeImages/716429-556x370.jpg",
+    "readyInMinutes": 25,
+    "servings": 3,
+    "summary": "Chickpeas cooked in a creamy coconut curry sauce with spices and vegetables — rich, aromatic, and vegan.",
+    "diets": ["vegan", "gluten free"],
+    "spoonacularScore": 86
+  },
+  {
+    "id": 22,
+    "title": "Apple Cinnamon Oatmeal",
+    "image": "https://spoonacular.com/recipeImages/715497-556x370.jpg",
+    "readyInMinutes": 10,
+    "servings": 2,
+    "summary": "Warm oatmeal cooked with apples, cinnamon, and a touch of honey — cozy and wholesome breakfast.",
+    "diets": ["vegetarian", "gluten free"],
+    "spoonacularScore": 80
+  },
+  {
+    "id": 23,
+    "title": "Turkey Meatballs in Tomato Sauce",
+    "image": "https://spoonacular.com/recipeImages/715447-556x370.jpg",
+    "readyInMinutes": 35,
+    "servings": 4,
+    "summary": "Juicy turkey meatballs cooked in rich tomato sauce, served with pasta or bread — hearty and protein-packed.",
+    "diets": ["high protein"],
+    "spoonacularScore": 88
+  },
+  {
+    "id": 24,
+    "title": "Zucchini Fritters with Yogurt Dip",
+    "image": "https://spoonacular.com/recipes/716429-556x370.jpg",
+    "readyInMinutes": 20,
+    "servings": 2,
+    "summary": "Crispy zucchini fritters served with a cool yogurt dip — great as appetizer or light meal.",
+    "diets": ["vegetarian", "gluten free"],
+    "spoonacularScore": 83
+  },
+  {
+    "id": 25,
+    "title": "Mushroom & Spinach Risotto",
+    "image": "https://spoonacular.com/recipeImages/716429-556x370.jpg",
+    "readyInMinutes": 40,
+    "servings": 3,
+    "summary": "Creamy risotto cooked with mushrooms, spinach, and parmesan — elegant yet comforting.",
+    "diets": ["vegetarian", "gluten free"],
+    "spoonacularScore": 90
+  }
+]

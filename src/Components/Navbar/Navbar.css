@@ -1,0 +1,8 @@
+.logo{
+    padding: 8px;
+    background: #8fbc8f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 18px;
+}
