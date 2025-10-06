@@ -42,18 +42,13 @@ const Recipe = ({ searchQuery }) => {
 
           // Optionally: filter by search query locally
           const filteredData = searchQuery
-          ? localData.filter((recipe) => {
-              // split search query into words
-              const queryWords = searchQuery.toLowerCase().split(",").map(q => q.trim());
-
-              // check if any word matches title or ingredients
-              return queryWords.every((word) => {
-                const inTitle = recipe.title.toLowerCase().includes(word);
-                const inIngredients = recipe.extendedIngredients?.some((ing) =>
-                  ing.name.toLowerCase().includes(word)
-                );
-                return inTitle || inIngredients;
-              });
+          ? localData.filter(recipe => {
+              const query = searchQuery.toLowerCase();
+              const titleMatch = recipe.title.toLowerCase().includes(query);
+              const ingredientMatch = recipe.extendedIngredients.some(ing =>
+                ing.name.toLowerCase().includes(query)
+              );
+              return titleMatch || ingredientMatch;
             })
           : localData;
 
@@ -95,7 +90,7 @@ const Recipe = ({ searchQuery }) => {
           transform transition duration-500 hover:scale-103 hover:shadow-2xl hover:-translate-y-2 group">
 
               {/* Image */}
-              <div className="relative w-full h-[30vh] sm:h-[28vh] md:h-[30vh] rounded-3xl overflow-hidden">
+              <div className="relative w-full h-[30vh] sm:h-[28vh] md:h-[30vh] overflow-hidden">
                 <img
                   src={recipe.image}
                   alt={recipe.title}
@@ -190,16 +185,19 @@ const Recipe = ({ searchQuery }) => {
                 className="shadow-lg w-150 h-100 object-cover my-4 rounded-2xl"
               />
               <div className="flex flex-col px-20">
-                <h2 className="font-bold text-xl mt-5 mb-5">Ingredients:</h2>
-                <ul className="list-disc ml-5 space-y-3 text-gray-800">
-                  {selectedRecipe.extendedIngredients?.map((ing) => (
-                    <li key={ing.id}>{ing.original}</li>
-                  ))}
+                <h2 className="font-bold text-black text-xl mt-5 mb-5">Ingredients:</h2>
+                <ul className="list-disc ml-5 space-y-2 text-gray-800">
+                  {selectedRecipe.extendedIngredients?.length
+                    ? selectedRecipe.extendedIngredients.map((ing) => (
+                        <li key={ing.id}>{ing.name}</li>
+                      ))
+                    : <li>No ingredients available.</li>}
                 </ul>
+
               </div>
             </div>
             <div>
-              <h2 className="font-bold text-xl mt-3 mb-3">Instructions:</h2>
+              <h2 className="font-bold text-black text-xl mt-3 mb-3">Instructions:</h2>
               <p className="text-gray-700">
                 {selectedRecipe.instructions
                   ? selectedRecipe.instructions.replace(/<[^>]+>/g, "")

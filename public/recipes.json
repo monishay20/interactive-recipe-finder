@@ -5,9 +5,18 @@
     "image": "https://spoonacular.com/recipeImages/716429-556x370.jpg",
     "readyInMinutes": 25,
     "servings": 2,
-    "summary": "A smooth & creamy tomato sauce infused with basil and garlic, tossed with your favorite pasta. Perfect for a cozy dinner.",
+    "summary": "A smooth & creamy tomato sauce infused with basil and garlic, tossed with pasta.",
     "diets": ["vegetarian", "gluten free"],
-    "spoonacularScore": 85
+    "spoonacularScore": 85,
+    "extendedIngredients": [
+      {"id":1,"name":"tomato"},
+      {"id":2,"name":"basil"},
+      {"id":3,"name":"garlic"},
+      {"id":4,"name":"pasta"},
+      {"id":5,"name":"olive oil"},
+      {"id":6,"name":"parmesan cheese"}
+    ],
+    "instructions": "Boil pasta until al dente. Heat olive oil in a pan and sauté garlic. Add chopped tomatoes and cook until soft. Stir in basil leaves. Mix pasta with the sauce. Sprinkle parmesan cheese on top. Season with salt and pepper. Serve warm. Garnish with extra basil. Enjoy fresh."
   },
   {
     "id": 2,
@@ -15,9 +24,19 @@
     "image": "https://spoonacular.com/recipeImages/715538-556x370.jpg",
     "readyInMinutes": 30,
     "servings": 3,
-    "summary": "A quick and tasty chicken fried rice loaded with colorful vegetables, eggs, and light soy seasoning.",
+    "summary": "Quick and tasty chicken fried rice with vegetables, eggs, and light soy seasoning.",
     "diets": ["high protein"],
-    "spoonacularScore": 80
+    "spoonacularScore": 80,
+    "extendedIngredients": [
+      {"id":1,"name":"chicken"},
+      {"id":2,"name":"rice"},
+      {"id":3,"name":"carrot"},
+      {"id":4,"name":"peas"},
+      {"id":5,"name":"soy sauce"},
+      {"id":6,"name":"egg"},
+      {"id":7,"name":"onion"}
+    ],
+    "instructions": "Cook rice and set aside. Dice chicken into small pieces. Heat oil in a pan, sauté onions. Add chicken and cook thoroughly. Stir in carrots and peas. Push ingredients aside and scramble eggs. Mix everything together. Add cooked rice. Pour soy sauce and stir well. Cook for 3 more minutes. Serve hot and enjoy."
   },
   {
     "id": 3,
@@ -25,9 +44,18 @@
     "image": "https://spoonacular.com/recipeImages/794349-556x370.jpg",
     "readyInMinutes": 10,
     "servings": 1,
-    "summary": "Simple and nutritious — mashed avocado seasoned with salt & pepper, topped with a sunny-side-up egg on toasted bread.",
+    "summary": "Mashed avocado seasoned with salt & pepper, topped with a sunny-side-up egg on toasted bread.",
     "diets": ["vegetarian"],
-    "spoonacularScore": 75
+    "spoonacularScore": 75,
+    "extendedIngredients": [
+      {"id":1,"name":"avocado"},
+      {"id":2,"name":"egg"},
+      {"id":3,"name":"bread"},
+      {"id":4,"name":"salt"},
+      {"id":5,"name":"pepper"},
+      {"id":6,"name":"lemon juice"}
+    ],
+    "instructions": "Toast the bread slices. Mash avocado with salt, pepper, and lemon juice. Fry an egg sunny-side up. Spread avocado mixture over toast. Place fried egg on top. Optionally sprinkle chili flakes. Garnish with fresh herbs. Serve immediately. Enjoy as a quick breakfast or snack."
   },
   {
     "id": 4,
@@ -35,9 +63,19 @@
     "image": "https://spoonacular.com/recipeImages/715433-556x370.jpg",
     "readyInMinutes": 20,
     "servings": 2,
-    "summary": "Fresh salmon fillets grilled and finished with a tangy lemon butter sauce — light, flavorful, and easy to make.",
+    "summary": "Fresh salmon fillets grilled with tangy lemon butter sauce.",
     "diets": ["pescatarian", "gluten free"],
-    "spoonacularScore": 90
+    "spoonacularScore": 90,
+    "extendedIngredients": [
+      {"id":1,"name":"salmon"},
+      {"id":2,"name":"lemon"},
+      {"id":3,"name":"butter"},
+      {"id":4,"name":"garlic"},
+      {"id":5,"name":"olive oil"},
+      {"id":6,"name":"salt"},
+      {"id":7,"name":"pepper"}
+    ],
+    "instructions": "Preheat grill to medium heat. Season salmon with salt and pepper. Melt butter and mix with lemon juice and minced garlic. Brush salmon with olive oil and grill for 4–5 minutes per side. Pour lemon butter sauce over salmon. Serve with steamed vegetables. Garnish with lemon slices. Enjoy a light, flavorful meal."
   },
   {
     "id": 5,
@@ -45,9 +83,19 @@
     "image": "https://spoonacular.com/recipeImages/660751-556x370.jpg",
     "readyInMinutes": 18,
     "servings": 2,
-    "summary": "Colorful mix of bell peppers, broccoli, carrots, and noodles stir-fried in soy garlic sauce — tasty and fast.",
+    "summary": "Bell peppers, broccoli, carrots, and noodles stir-fried in soy garlic sauce.",
     "diets": ["vegan"],
-    "spoonacularScore": 78
+    "spoonacularScore": 78,
+    "extendedIngredients": [
+      {"id":1,"name":"noodles"},
+      {"id":2,"name":"bell pepper"},
+      {"id":3,"name":"broccoli"},
+      {"id":4,"name":"carrot"},
+      {"id":5,"name":"soy sauce"},
+      {"id":6,"name":"garlic"},
+      {"id":7,"name":"oil"}
+    ],
+    "instructions": "Cook noodles as per package instructions. Heat oil in a pan. Sauté garlic until fragrant. Add vegetables and stir fry for 5 minutes. Toss in cooked noodles. Add soy sauce and stir well. Cook for 2 more minutes. Season with salt and pepper. Garnish with sesame seeds. Serve hot and enjoy."
   },
   {
     "id": 6,
@@ -55,9 +103,19 @@
     "image": "https://spoonacular.com/recipeImages/630508-556x370.jpg",
     "readyInMinutes": 15,
     "servings": 2,
-    "summary": "Crunchy salad with seasoned ground beef, lettuce, corn, tomatoes, cheese, and a zesty dressing.",
+    "summary": "Crunchy salad with seasoned ground beef, lettuce, corn, tomatoes, cheese, and zesty dressing.",
     "diets": ["high protein"],
-    "spoonacularScore": 82
+    "spoonacularScore": 82,
+    "extendedIngredients": [
+      {"id":1,"name":"ground beef"},
+      {"id":2,"name":"lettuce"},
+      {"id":3,"name":"tomato"},
+      {"id":4,"name":"corn"},
+      {"id":5,"name":"cheese"},
+      {"id":6,"name":"taco seasoning"},
+      {"id":7,"name":"dressing"}
+    ],
+    "instructions": "Cook ground beef with taco seasoning. Chop lettuce, tomato, and prepare corn. Mix vegetables in a large bowl. Add cooked beef on top. Sprinkle shredded cheese. Drizzle with dressing. Toss lightly. Serve immediately. Optionally add tortilla chips for crunch. Enjoy flavorful tacos in salad form."
   },
   {
     "id": 7,
@@ -65,9 +123,18 @@
     "image": "https://spoonacular.com/recipeImages/715497-556x370.jpg",
     "readyInMinutes": 12,
     "servings": 2,
-    "summary": "Fluffy pancakes made with ripe bananas and oats — great for a sweet breakfast that’s also wholesome.",
+    "summary": "Fluffy pancakes made with ripe bananas and oats — great for a wholesome breakfast.",
     "diets": ["vegetarian"],
-    "spoonacularScore": 70
+    "spoonacularScore": 70,
+    "extendedIngredients": [
+      {"id":1,"name":"banana"},
+      {"id":2,"name":"oats"},
+      {"id":3,"name":"egg"},
+      {"id":4,"name":"milk"},
+      {"id":5,"name":"baking powder"},
+      {"id":6,"name":"vanilla extract"}
+    ],
+    "instructions": "Mash bananas in a bowl. Mix in oats, egg, milk, baking powder, and vanilla extract. Heat a non-stick pan. Pour batter to form small pancakes. Cook until bubbles form, then flip. Cook another 2 minutes. Serve with honey or maple syrup. Add fruits as topping if desired. Enjoy a healthy breakfast."
   },
   {
     "id": 8,
@@ -75,9 +142,19 @@
     "image": "https://spoonacular.com/recipeImages/716429-556x370.jpg",
     "readyInMinutes": 35,
     "servings": 4,
-    "summary": "A velvety mushroom soup with onions, garlic, cream, and herbs — serve with crusty bread for comfort food.",
+    "summary": "A velvety mushroom soup with onions, garlic, cream, and herbs.",
     "diets": ["vegetarian", "gluten free"],
-    "spoonacularScore": 88
+    "spoonacularScore": 88,
+    "extendedIngredients": [
+      {"id":1,"name":"mushroom"},
+      {"id":2,"name":"onion"},
+      {"id":3,"name":"garlic"},
+      {"id":4,"name":"cream"},
+      {"id":5,"name":"butter"},
+      {"id":6,"name":"vegetable stock"},
+      {"id":7,"name":"thyme"}
+    ],
+    "instructions": "Melt butter in a large pot. Sauté onions and garlic until translucent. Add sliced mushrooms and cook for 5–7 minutes. Pour in vegetable stock and simmer for 10 minutes. Stir in cream and thyme. Use a blender for smooth consistency. Season with salt and pepper. Reheat gently. Serve with crusty bread. Enjoy creamy goodness."
   },
   {
     "id": 9,
@@ -85,9 +162,19 @@
     "image": "https://spoonacular.com/recipeImages/715495-556x370.jpg",
     "readyInMinutes": 22,
     "servings": 2,
-    "summary": "Juicy shrimp stir-fried with broccoli in a garlicky soy sauce — light yet full of flavor.",
+    "summary": "Juicy shrimp stir-fried with broccoli in a garlicky soy sauce.",
     "diets": ["pescatarian", "gluten free"],
-    "spoonacularScore": 86
+    "spoonacularScore": 86,
+    "extendedIngredients": [
+      {"id":1,"name":"shrimp"},
+      {"id":2,"name":"broccoli"},
+      {"id":3,"name":"garlic"},
+      {"id":4,"name":"soy sauce"},
+      {"id":5,"name":"sesame oil"},
+      {"id":6,"name":"ginger"},
+      {"id":7,"name":"oil"}
+    ],
+    "instructions": "Heat oil in a pan. Sauté garlic and ginger until fragrant. Add shrimp and cook until pink. Add broccoli florets and stir fry. Pour soy sauce and sesame oil. Cook for 3–4 minutes until broccoli is tender. Season with salt and pepper. Serve hot with rice or noodles. Garnish with sesame seeds. Enjoy a healthy meal."
   },
   {
     "id": 10,
@@ -95,9 +182,19 @@
     "image": "https://spoonacular.com/recipeImages/636432-556x370.jpg",
     "readyInMinutes": 25,
     "servings": 12,
-    "summary": "Classic soft-baked chocolate chip cookies — buttery, sweet, and perfect with milk or coffee.",
+    "summary": "Classic soft-baked chocolate chip cookies — buttery, sweet, and perfect with milk.",
     "diets": ["vegetarian"],
-    "spoonacularScore": 95
+    "spoonacularScore": 95,
+    "extendedIngredients": [
+      {"id":1,"name":"flour"},
+      {"id":2,"name":"sugar"},
+      {"id":3,"name":"butter"},
+      {"id":4,"name":"egg"},
+      {"id":5,"name":"chocolate chips"},
+      {"id":6,"name":"baking soda"},
+      {"id":7,"name":"vanilla extract"}
+    ],
+    "instructions": "Preheat oven to 180°C. Cream butter and sugar. Add eggs and vanilla extract. Mix in flour and baking soda. Fold in chocolate chips. Drop spoonfuls onto baking tray. Bake for 10–12 minutes. Let cool on rack. Enjoy soft and gooey cookies. Serve with milk or coffee."
   },
   {
     "id": 11,
@@ -105,9 +202,19 @@
     "image": "https://spoonacular.com/recipeImages/780624-556x370.jpg",
     "readyInMinutes": 10,
     "servings": 2,
-    "summary": "Fresh cucumbers, tomatoes, olives, and feta cheese tossed in olive oil and herbs — refreshing side or light meal.",
+    "summary": "Fresh cucumbers, tomatoes, olives, and feta cheese tossed in olive oil and herbs.",
     "diets": ["vegetarian", "gluten free"],
-    "spoonacularScore": 83
+    "spoonacularScore": 83,
+    "extendedIngredients": [
+      {"id":1,"name":"cucumber"},
+      {"id":2,"name":"tomato"},
+      {"id":3,"name":"feta cheese"},
+      {"id":4,"name":"olive oil"},
+      {"id":5,"name":"olives"},
+      {"id":6,"name":"red onion"},
+      {"id":7,"name":"oregano"}
+    ],
+    "instructions": "Chop cucumber, tomato, and red onion. Combine in a bowl. Add olives and feta cheese. Drizzle with olive oil. Sprinkle oregano. Toss gently to mix. Season with salt and pepper. Serve fresh as a side or light meal. Optional: add a splash of lemon juice. Enjoy a refreshing Greek salad."
   },
   {
     "id": 12,
@@ -115,9 +222,20 @@
     "image": "https://spoonacular.com/recipeImages/654959-556x370.jpg",
     "readyInMinutes": 15,
     "servings": 1,
-    "summary": "Whole grain bread layered with turkey slices, mashed avocado, lettuce, and tomato — a quick wholesome sandwich.",
+    "summary": "Whole grain bread layered with turkey, mashed avocado, lettuce, and tomato.",
     "diets": ["high protein"],
-    "spoonacularScore": 77
+    "spoonacularScore": 77,
+    "extendedIngredients": [
+      {"id":1,"name":"whole grain bread"},
+      {"id":2,"name":"turkey slices"},
+      {"id":3,"name":"avocado"},
+      {"id":4,"name":"lettuce"},
+      {"id":5,"name":"tomato"},
+      {"id":6,"name":"mayonnaise"},
+      {"id":7,"name":"salt"},
+      {"id":8,"name":"pepper"}
+    ],
+    "instructions": "Toast the bread lightly. Mash avocado with salt and pepper. Spread avocado on bread slices. Layer turkey slices, lettuce, and tomato. Optionally add mayonnaise. Close sandwich with another bread slice. Cut diagonally. Serve immediately. Perfect for a quick, nutritious lunch."
   },
   {
     "id": 13,
@@ -125,9 +243,19 @@
     "image": "https://spoonacular.com/recipeImages/581586-556x370.jpg",
     "readyInMinutes": 10,
     "servings": 1,
-    "summary": "Eggs whisked and cooked with mixed vegetables like bell peppers, spinach, onions — a quick protein breakfast.",
+    "summary": "Eggs whisked and cooked with mixed vegetables like bell peppers and spinach.",
     "diets": ["vegetarian", "gluten free"],
-    "spoonacularScore": 79
+    "spoonacularScore": 79,
+    "extendedIngredients": [
+      {"id":1,"name":"egg"},
+      {"id":2,"name":"bell pepper"},
+      {"id":3,"name":"spinach"},
+      {"id":4,"name":"onion"},
+      {"id":5,"name":"salt"},
+      {"id":6,"name":"pepper"},
+      {"id":7,"name":"cheese"}
+    ],
+    "instructions": "Chop bell peppers, spinach, and onion. Whisk eggs with salt and pepper. Heat a pan with oil. Add vegetables and sauté briefly. Pour eggs over vegetables. Cook until set. Optionally sprinkle cheese. Fold omelette and serve hot. Enjoy a quick, healthy breakfast."
   },
   {
     "id": 14,
@@ -135,9 +263,20 @@
     "image": "https://spoonacular.com/recipeImages/716427-556x370.jpg",
     "readyInMinutes": 20,
     "servings": 2,
-    "summary": "Zucchini sliced into noodles and coated in fresh basil pesto — low carb and full of flavor.",
+    "summary": "Zucchini sliced into noodles and coated in fresh basil pesto — low carb and flavorful.",
     "diets": ["vegetarian", "low carb", "gluten free"],
-    "spoonacularScore": 84
+    "spoonacularScore": 84,
+    "extendedIngredients": [
+      {"id":1,"name":"zucchini"},
+      {"id":2,"name":"basil"},
+      {"id":3,"name":"pine nuts"},
+      {"id":4,"name":"garlic"},
+      {"id":5,"name":"olive oil"},
+      {"id":6,"name":"parmesan cheese"},
+      {"id":7,"name":"salt"},
+      {"id":8,"name":"pepper"}
+    ],
+    "instructions": "Use a spiralizer to make zucchini noodles. Prepare pesto by blending basil, pine nuts, garlic, and olive oil. Toss zucchini noodles with pesto. Sprinkle parmesan cheese. Season with salt and pepper. Cook briefly if desired. Serve immediately. Garnish with extra pine nuts. Enjoy a fresh low-carb dish."
   },
   {
     "id": 15,
@@ -145,9 +284,18 @@
     "image": "https://spoonacular.com/recipeImages/794349-556x370.jpg",
     "readyInMinutes": 5,
     "servings": 1,
-    "summary": "Blended mango with banana and coconut milk, topped with granola and fresh fruit — perfect for breakfast.",
+    "summary": "Blended mango with banana and coconut milk, topped with granola and fresh fruit.",
     "diets": ["vegan", "gluten free"],
-    "spoonacularScore": 90
+    "spoonacularScore": 90,
+    "extendedIngredients": [
+      {"id":1,"name":"mango"},
+      {"id":2,"name":"banana"},
+      {"id":3,"name":"coconut milk"},
+      {"id":4,"name":"granola"},
+      {"id":5,"name":"strawberries"},
+      {"id":6,"name":"blueberries"}
+    ],
+    "instructions": "Peel and chop mango and banana. Blend with coconut milk until smooth. Pour into a bowl. Top with granola, strawberries, and blueberries. Optionally drizzle honey. Serve immediately chilled. Enjoy as a refreshing breakfast or snack."
   },
   {
     "id": 16,
@@ -155,9 +303,19 @@
     "image": "https://spoonacular.com/recipeImages/716429-556x370.jpg",
     "readyInMinutes": 15,
     "servings": 2,
-    "summary": "Roasted beetroot tossed with greens, feta, and a tangy vinaigrette — earthy and refreshing.",
+    "summary": "Roasted beetroot tossed with greens, feta, and tangy vinaigrette.",
     "diets": ["vegetarian", "gluten free"],
-    "spoonacularScore": 82
+    "spoonacularScore": 82,
+    "extendedIngredients": [
+      {"id":1,"name":"beetroot"},
+      {"id":2,"name":"mixed greens"},
+      {"id":3,"name":"feta cheese"},
+      {"id":4,"name":"olive oil"},
+      {"id":5,"name":"balsamic vinegar"},
+      {"id":6,"name":"salt"},
+      {"id":7,"name":"pepper"}
+    ],
+    "instructions": "Roast beetroot until tender. Chop into cubes. Mix with greens and crumbled feta. Whisk olive oil with balsamic vinegar, salt, and pepper. Drizzle dressing over salad. Toss gently. Serve fresh. Optionally add walnuts or seeds. Enjoy a vibrant, nutritious salad."
   },
   {
     "id": 17,
@@ -165,9 +323,18 @@
     "image": "https://spoonacular.com/recipeImages/715447-556x370.jpg",
     "readyInMinutes": 25,
     "servings": 3,
-    "summary": "Grilled chicken chunks glazed in sweet teriyaki sauce, served on skewers with veggies — fun and tasty.",
+    "summary": "Grilled chicken chunks glazed in sweet teriyaki sauce with vegetables.",
     "diets": ["high protein"],
-    "spoonacularScore": 88
+    "spoonacularScore": 88,
+    "extendedIngredients": [
+      {"id":1,"name":"chicken"},
+      {"id":2,"name":"teriyaki sauce"},
+      {"id":3,"name":"bell pepper"},
+      {"id":4,"name":"onion"},
+      {"id":5,"name":"oil"},
+      {"id":6,"name":"skewers"}
+    ],
+    "instructions": "Cut chicken into chunks. Marinate in teriyaki sauce for 15 minutes. Thread chicken and vegetables onto skewers. Preheat grill and lightly oil. Grill skewers for 4–5 minutes per side. Brush with extra sauce. Serve hot. Optionally garnish with sesame seeds. Enjoy flavorful skewers."
   },
   {
     "id": 18,
@@ -175,9 +342,19 @@
     "image": "https://spoonacular.com/recipeImages/784786-556x370.jpg",
     "readyInMinutes": 20,
     "servings": 2,
-    "summary": "Nutty quinoa mixed with black beans, corn, tomatoes, and lime — healthy and filling.",
+    "summary": "Nutty quinoa mixed with black beans, corn, tomatoes, and lime.",
     "diets": ["vegan", "gluten free"],
-    "spoonacularScore": 85
+    "spoonacularScore": 85,
+    "extendedIngredients": [
+      {"id":1,"name":"quinoa"},
+      {"id":2,"name":"black beans"},
+      {"id":3,"name":"corn"},
+      {"id":4,"name":"tomato"},
+      {"id":5,"name":"lime"},
+      {"id":6,"name":"cilantro"},
+      {"id":7,"name":"olive oil"}
+    ],
+    "instructions": "Cook quinoa and let cool. Mix with black beans, corn, and chopped tomatoes. Squeeze lime juice. Drizzle olive oil. Add chopped cilantro. Toss well. Season with salt and pepper. Serve chilled or at room temperature. Perfect for a healthy lunch or side dish."
   },
   {
     "id": 19,
@@ -185,9 +362,19 @@
     "image": "https://spoonacular.com/recipeImages/715497-556x370.jpg",
     "readyInMinutes": 20,
     "servings": 2,
-    "summary": "Soft tortillas filled with spiced shrimp, cabbage slaw, and lime crema — vibrant and flavorful.",
+    "summary": "Soft tortillas filled with spiced shrimp, cabbage slaw, and lime crema.",
     "diets": ["pescatarian"],
-    "spoonacularScore": 87
+    "spoonacularScore": 87,
+    "extendedIngredients": [
+      {"id":1,"name":"shrimp"},
+      {"id":2,"name":"tortillas"},
+      {"id":3,"name":"cabbage"},
+      {"id":4,"name":"lime"},
+      {"id":5,"name":"mayonnaise"},
+      {"id":6,"name":"chili powder"},
+      {"id":7,"name":"cilantro"}
+    ],
+    "instructions": "Season shrimp with chili powder. Sauté shrimp until cooked. Prepare cabbage slaw with lime juice and mayonnaise. Warm tortillas. Assemble tacos with shrimp and slaw. Garnish with cilantro. Serve immediately. Optionally add avocado slices. Enjoy zesty and fresh tacos."
   },
   {
     "id": 20,
@@ -195,9 +382,20 @@
     "image": "https://spoonacular.com/recipeImages/716427-556x370.jpg",
     "readyInMinutes": 30,
     "servings": 3,
-    "summary": "Pasta shells stuffed with ricotta and spinach, baked in marinara sauce and topped with cheese — comforting and hearty.",
+    "summary": "Pasta shells stuffed with ricotta and spinach, baked in marinara sauce.",
     "diets": ["vegetarian"],
-    "spoonacularScore": 89
+    "spoonacularScore": 89,
+    "extendedIngredients": [
+      {"id":1,"name":"pasta shells"},
+      {"id":2,"name":"ricotta cheese"},
+      {"id":3,"name":"spinach"},
+      {"id":4,"name":"marinara sauce"},
+      {"id":5,"name":"mozzarella"},
+      {"id":6,"name":"parmesan"},
+      {"id":7,"name":"salt"},
+      {"id":8,"name":"pepper"}
+    ],
+    "instructions": "Cook pasta shells until al dente. Sauté spinach lightly. Mix ricotta with spinach, salt, and pepper. Stuff pasta shells with mixture. Place in baking dish. Pour marinara sauce over shells. Sprinkle mozzarella and parmesan. Bake at 180°C for 20 minutes. Serve hot. Enjoy a comforting meal."
   },
   {
     "id": 21,
@@ -205,9 +403,19 @@
     "image": "https://spoonacular.com/recipeImages/716429-556x370.jpg",
     "readyInMinutes": 25,
     "servings": 3,
-    "summary": "Chickpeas cooked in a creamy coconut curry sauce with spices and vegetables — rich, aromatic, and vegan.",
+    "summary": "Chickpeas cooked in creamy coconut curry sauce with spices and vegetables.",
     "diets": ["vegan", "gluten free"],
-    "spoonacularScore": 86
+    "spoonacularScore": 86,
+    "extendedIngredients": [
+      {"id":1,"name":"chickpeas"},
+      {"id":2,"name":"coconut milk"},
+      {"id":3,"name":"onion"},
+      {"id":4,"name":"garlic"},
+      {"id":5,"name":"ginger"},
+      {"id":6,"name":"curry powder"},
+      {"id":7,"name":"spinach"}
+    ],
+    "instructions": "Sauté onions, garlic, and ginger in oil. Add curry powder and cook briefly. Stir in chickpeas and coconut milk. Simmer for 10 minutes. Add spinach and cook until wilted. Season with salt and pepper. Serve with rice or naan. Garnish with fresh cilantro. Enjoy creamy coconut curry."
   },
   {
     "id": 22,
@@ -215,9 +423,18 @@
     "image": "https://spoonacular.com/recipeImages/715497-556x370.jpg",
     "readyInMinutes": 10,
     "servings": 2,
-    "summary": "Warm oatmeal cooked with apples, cinnamon, and a touch of honey — cozy and wholesome breakfast.",
+    "summary": "Warm oatmeal cooked with apples, cinnamon, and a touch of honey.",
     "diets": ["vegetarian", "gluten free"],
-    "spoonacularScore": 80
+    "spoonacularScore": 80,
+    "extendedIngredients": [
+      {"id":1,"name":"oats"},
+      {"id":2,"name":"apple"},
+      {"id":3,"name":"cinnamon"},
+      {"id":4,"name":"milk"},
+      {"id":5,"name":"honey"},
+      {"id":6,"name":"salt"}
+    ],
+    "instructions": "Cook oats in milk with a pinch of salt. Dice apples and add to oats. Sprinkle cinnamon. Stir and simmer for 5–7 minutes. Sweeten with honey. Serve warm in bowls. Optionally top with nuts. Enjoy a cozy breakfast."
   },
   {
     "id": 23,
@@ -225,9 +442,20 @@
     "image": "https://spoonacular.com/recipeImages/715447-556x370.jpg",
     "readyInMinutes": 35,
     "servings": 4,
-    "summary": "Juicy turkey meatballs cooked in rich tomato sauce, served with pasta or bread — hearty and protein-packed.",
+    "summary": "Juicy turkey meatballs cooked in rich tomato sauce.",
     "diets": ["high protein"],
-    "spoonacularScore": 88
+    "spoonacularScore": 88,
+    "extendedIngredients": [
+      {"id":1,"name":"ground turkey"},
+      {"id":2,"name":"breadcrumbs"},
+      {"id":3,"name":"egg"},
+      {"id":4,"name":"garlic"},
+      {"id":5,"name":"tomato sauce"},
+      {"id":6,"name":"parmesan"},
+      {"id":7,"name":"onion"},
+      {"id":8,"name":"olive oil"}
+    ],
+    "instructions": "Mix turkey, breadcrumbs, egg, garlic, and seasoning. Form meatballs. Heat olive oil in pan and brown meatballs. Add tomato sauce and simmer for 20 minutes. Sprinkle parmesan before serving. Serve with pasta or bread. Enjoy hearty meatballs."
   },
   {
     "id": 24,
@@ -235,9 +463,20 @@
     "image": "https://spoonacular.com/recipes/716429-556x370.jpg",
     "readyInMinutes": 20,
     "servings": 2,
-    "summary": "Crispy zucchini fritters served with a cool yogurt dip — great as appetizer or light meal.",
+    "summary": "Crispy zucchini fritters served with cool yogurt dip.",
     "diets": ["vegetarian", "gluten free"],
-    "spoonacularScore": 83
+    "spoonacularScore": 83,
+    "extendedIngredients": [
+      {"id":1,"name":"zucchini"},
+      {"id":2,"name":"egg"},
+      {"id":3,"name":"flour"},
+      {"id":4,"name":"salt"},
+      {"id":5,"name":"pepper"},
+      {"id":6,"name":"yogurt"},
+      {"id":7,"name":"lemon juice"},
+      {"id":8,"name":"garlic"}
+    ],
+    "instructions": "Grate zucchini and squeeze out excess water. Mix with egg, flour, salt, and pepper. Heat oil in a pan. Form small fritters and fry until golden. Mix yogurt with lemon juice and garlic for dip. Serve fritters hot with dip. Enjoy as appetizer or snack."
   },
   {
     "id": 25,
@@ -245,8 +484,21 @@
     "image": "https://spoonacular.com/recipeImages/716429-556x370.jpg",
     "readyInMinutes": 40,
     "servings": 3,
-    "summary": "Creamy risotto cooked with mushrooms, spinach, and parmesan — elegant yet comforting.",
+    "summary": "Creamy risotto cooked with mushrooms, spinach, and parmesan.",
     "diets": ["vegetarian", "gluten free"],
-    "spoonacularScore": 90
+    "spoonacularScore": 90,
+    "extendedIngredients": [
+      {"id":1,"name":"arborio rice"},
+      {"id":2,"name":"mushrooms"},
+      {"id":3,"name":"spinach"},
+      {"id":4,"name":"onion"},
+      {"id":5,"name":"garlic"},
+      {"id":6,"name":"vegetable stock"},
+      {"id":7,"name":"parmesan cheese"},
+      {"id":8,"name":"butter"}
+    ],
+    "instructions": "Sauté onions and garlic in butter. Add mushrooms and cook until soft. Stir in rice and cook for 2 minutes. Gradually add vegetable stock, stirring constantly. Cook until rice is creamy and tender. Mix in spinach. Sprinkle parmesan. Season with salt and pepper. Serve warm. Enjoy a comforting risotto."
   }
+
 ]
+

@@ -63,10 +63,14 @@ Users often don't know what to cook with the ingredients they have. This app let
 
 ```bash
 git clone https://github.com/your-username/recipe-app.git
-cd recipe-app
+cd recipe-finder
+
+---
 
 2. 🌐 Live Deployment
-The app is deployed on Vercel: https://interactive-recipe-finder-ten.vercel.app/
+The app is deployed on Vercel: https://github.com/monishay20/interactive-recipe-finder
+
+---
 
 Future Scope:
 
@@ -75,9 +79,13 @@ Add nutrition facts for each recipe.
 Add advanced filters for diet preferences (vegan, keto, etc.).
 Implement multi-language support.
 
+---
+
 📚 References:
 
 Spoonacular API Documentation
 React Documentation
 Tailwind CSS Documentation
 Vercel Deployment
+
+---
