@@ -58,7 +58,7 @@ const Recipe = ({ searchQuery }) => {
           : localData;
 
 
-          setRecipes(filteredData);
+          setRecipes(filteredData.slice(0,6));
         } catch (jsonError) {
           console.error("Error loading local JSON:", jsonError);
         }
